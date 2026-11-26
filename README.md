@@ -229,3 +229,9 @@ Developing practical knowledge and technical skills through structured training 
 - Best Student of the Year (2025–2026) and Cultural Secretary, Pioneer College of Arts and Science
 - Best NSS Volunteer Award (2023)
 - Kho-Kho and Kabaddi winner; Volleyball runner-up
+
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Sujitha0110&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Sujitha0110&layout=compact&theme=tokyonight)
